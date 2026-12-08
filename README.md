@@ -2,7 +2,7 @@
 
 **Software Engineer** — I build the whole product, from the engine to the surface. Backend with **.NET / C#**, mobile with **Flutter / Dart**, data & analytics with **SQL, Python & Power BI**. Background in **Computer Science & Statistics** from Ain Shams University.
 
-🌐 **[portfolio-moaazali.vercel.app](https://portfolio-moaazali.vercel.app)** • [LinkedIn](https://linkedin.com/in/moaz-ali-ali) • [Email](mailto:moaazali3@gmail.com) • [GitHub](https://github.com/moaazali3)
+🌐 **[portfolio-moaazali.vercel.app](https://portfolio-moaazali.vercel.app)** • [LinkedIn](https://linkedin.com/in/moaaz-ali-ali) • [Email](mailto:moaazali3@gmail.com) • [GitHub](https://github.com/moaazali3)
 
 ---
 
